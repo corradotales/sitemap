@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://jukeboxapp.eu/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/en/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jukeboxapp.eu/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/da/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/el/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/he/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/no/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/pl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/ro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/sv/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jukeboxapp.eu/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jukeboxapp.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jukeboxapp.eu/en/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+</urlset>
